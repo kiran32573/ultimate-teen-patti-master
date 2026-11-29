@@ -1,4 +1,4 @@
 {
-  "action": "url",
+  "action": "close",
   "url": "https://example.com"
 }
