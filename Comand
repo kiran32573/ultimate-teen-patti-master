@@ -1,0 +1,18 @@
+{
+  "action": "url",
+  "url": "https://example.com"
+}
+
+-----
+
+{
+  "action": "close",
+  "url": "https://example.com"
+}
+
+-----
+
+{
+  "action": "both",
+  "url": "https://your-link-here.com"
+}
